@@ -1,5 +1,7 @@
 # langgraph-rag-agent
 
+[![CI](https://github.com/tahirs95/langgraph-rag-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/tahirs95/langgraph-rag-agent/actions/workflows/ci.yml)
+
 A small, production-style template for a retrieval-augmented generation (RAG) agent:
 a LangGraph workflow behind a FastAPI service, answers with checked citations, and an
 eval script you can run in CI. It runs fully offline by default, so you can clone it and
@@ -177,8 +179,7 @@ eval to check.
 - Citation checking verifies that cited numbers point at retrieved chunks. It does not
   verify that the cited chunk supports the sentence (that needs an extra model call).
 - No auth, rate limiting or streaming in the API; add them for your setting.
-- The Docker image and the CI workflow were written for this repo, but the image build
-  could not be run in the environment where this was developed.
+- CI builds the Docker image and checks `/ask` on every push. `docker compose up` itself has only been checked for valid config, not run.
 
 ## Development
 
