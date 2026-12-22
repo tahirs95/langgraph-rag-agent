@@ -1,0 +1,14 @@
+{"question": "How long is the Team plan trial?", "answerable": true, "expected_sources": ["billing.md"], "must_include": ["14-day"]}
+{"question": "Can I get a refund on a yearly plan?", "answerable": true, "expected_sources": ["billing.md"], "must_include": ["30 days"]}
+{"question": "How much does the Team plan cost per member when billed monthly?", "answerable": true, "expected_sources": ["billing.md"], "must_include": ["8 USD"]}
+{"question": "What happens to conflicting edits made offline?", "answerable": true, "expected_sources": ["sync-and-offline.md"], "must_include": ["conflict copy"]}
+{"question": "Are large attachments available offline?", "answerable": true, "expected_sources": ["sync-and-offline.md"], "must_include": ["50 MB"]}
+{"question": "What is the API rate limit per token?", "answerable": true, "expected_sources": ["api.md"], "must_include": ["120 requests"]}
+{"question": "How are webhook requests signed?", "answerable": true, "expected_sources": ["api.md"], "must_include": ["HMAC-SHA256"]}
+{"question": "How long does the export download link stay valid?", "answerable": true, "expected_sources": ["security.md"], "must_include": ["7 days"]}
+{"question": "How are notes encrypted at rest?", "answerable": true, "expected_sources": ["security.md"], "must_include": ["AES-256"]}
+{"question": "How many workspaces can one account belong to?", "answerable": true, "expected_sources": ["getting-started.md"], "must_include": ["10 workspaces"]}
+{"question": "Which keyboard shortcut opens the command palette?", "answerable": true, "expected_sources": ["getting-started.md"], "must_include": ["Ctrl+K"]}
+{"question": "Who won the football world cup in 2018?", "answerable": false}
+{"question": "What is the capital of Australia?", "answerable": false}
+{"question": "Does Quillpad have a native Linux desktop client?", "answerable": false}

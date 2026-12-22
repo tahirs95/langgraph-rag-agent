@@ -1,0 +1,13 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      RAG_DOCS_DIR: /app/data/docs
+    volumes:
+      # Mount your own documents here; they are re-indexed on start-up.
+      - ./data/docs:/app/data/docs:ro
